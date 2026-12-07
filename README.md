@@ -33,7 +33,7 @@
 
 ---
 
-## `// tech stack`
+## `Tech stack`
 
 **Frontend & UI**
 
@@ -69,7 +69,7 @@
 
 ---
 
-## `// featured projects`
+## `Featured projects`
 
 <table>
   <tr>
@@ -100,7 +100,7 @@
 
 ---
 
-## `// github stats`
+## `Github stats`
 
 <p align="center">
   <img src="https://github-fix-by-rd.vercel.app/api/rpg?username=13507-IN&theme=cyberpunk&timezone=Asia%2FKolkata&grace_days=1" alt="RPG Character Sheet" width="480" />
@@ -112,7 +112,7 @@
 </p>
 ---
 
-## `// contribution graph`
+## `Contribution graph`
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/13507-IN/13507-IN/output/github-contribution-grid-snake.svg" alt="contribution snake" />
